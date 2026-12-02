@@ -1,9 +1,8 @@
 ---
 title: "Playwright Test Agents: A Practical Guide to Planning, Generating and Healing tests"
 description: >-
-  Test automation goes beyond browser interactions. It involves understanding features, identifying test coverage, writing maintainable checks, and investigating failures. Playwright Test Agents bring AI assistance to these steps.
-This guide explores the Planner, Generator, and Healer through practical Playwright and TypeScript examples, covering workflows, prompts, review points, and limitations when integrating agents into an existing QA framework.
-date: '2026-11-24'
+  Test automation goes beyond browser interactions. It involves understanding features, identifying test coverage, writing maintainable checks, and investigating failures. Playwright Test Agents bring AI assistance to these steps.This guide explores the Planner, Generator, and Healer through practical Playwright and TypeScript examples, covering workflows, prompts, review points, and limitations when integrating agents into an existing QA framework.
+date: '2026-12-02'
 author: ScaleReal Team
 image: '/images/blog/img_1795500052183_2023.png'
 url: playwright-test-agents-a-practical-guide-to-planning-generating-and-healing-tests
